@@ -1,0 +1,22 @@
+{
+  "pythonVersion": "3.13",
+  "pythonPlatform": "Linux",
+  "typeCheckingMode": "off",
+
+  "venvPath": "../../env",
+  "venv": ".",
+
+  "executionEnvironments": [
+    {
+      "root": ".",
+
+      "extraPaths": [
+        "../",
+        "../frappe/frappe",
+        "../erpnext/erpnext",
+        "../urmei/urmei",
+        "../../env/lib/python3.13/site-packages"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:campaign_name",
+ "creation": "2026-01-27 15:40:38.974737",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "campaign_name",
+  "valid_from",
+  "valid_till",
+  "column_break_tkay",
+  "influncer",
+  "campaign_code",
+  "pricing_rule",
+  "commission_details_section",
+  "expected_commission",
+  "column_break_oacp",
+  "earned_commission",
+  "section_break_xso1",
+  "quotation_details_of_smc",
+  "section_break_tlgt",
+  "video",
+  "image_1",
+  "image_2",
+  "image_3",
+  "column_break_orok",
+  "facebook_campaign_link",
+  "ticktok_campaign_link"
+ ],
+ "fields": [
+  {
+   "fieldname": "campaign_name",
+   "fieldtype": "Data",
+   "label": "Campaign Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "valid_from",
+   "fieldtype": "Date",
+   "label": "Valid From "
+  },
+  {
+   "fieldname": "valid_till",
+   "fieldtype": "Date",
+   "label": "Valid Till"
+  },
+  {
+   "fieldname": "column_break_tkay",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "influncer",
+   "fieldtype": "Link",
+   "label": "Influncer",
+   "options": "Influencer"
+  },
+  {
+   "fieldname": "campaign_code",
+   "fieldtype": "Data",
+   "label": "Campaign Code"
+  },
+  {
+   "fieldname": "pricing_rule",
+   "fieldtype": "Link",
+   "label": "Pricing Rule",
+   "options": "Pricing Rule"
+  },
+  {
+   "fieldname": "video",
+   "fieldtype": "Attach",
+   "label": "Video"
+  },
+  {
+   "fieldname": "image_1",
+   "fieldtype": "Attach Image",
+   "label": "Image 1"
+  },
+  {
+   "fieldname": "image_2",
+   "fieldtype": "Attach Image",
+   "label": "Image 2"
+  },
+  {
+   "fieldname": "image_3",
+   "fieldtype": "Attach Image",
+   "label": "Image 3"
+  },
+  {
+   "fieldname": "column_break_orok",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "facebook_campaign_link",
+   "fieldtype": "Data",
+   "label": "Facebook Campaign Link"
+  },
+  {
+   "fieldname": "ticktok_campaign_link",
+   "fieldtype": "Data",
+   "label": "Ticktok Campaign Link "
+  },
+  {
+   "fieldname": "commission_details_section",
+   "fieldtype": "Section Break",
+   "label": "Commission Details"
+  },
+  {
+   "fieldname": "section_break_xso1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "expected_commission",
+   "fieldtype": "Float",
+   "label": "Expected Commission"
+  },
+  {
+   "fieldname": "earned_commission",
+   "fieldtype": "Float",
+   "label": "Earned Commission"
+  },
+  {
+   "fieldname": "column_break_oacp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_tlgt",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "quotation_details_of_smc",
+   "fieldtype": "Table",
+   "label": "Quotation Details Of SMC",
+   "options": "Quotations Of SMC"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Quotation",
+   "link_fieldname": "custom_social_media_campaign"
+  }
+ ],
+ "modified": "2026-02-13 15:56:05.737792",
+ "modified_by": "Administrator",
+ "module": "Urmei",
+ "name": "Social Media Campaign",
+ "naming_rule": "By fieldname",
+ "owner": "anu@mail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,57 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"90eKwGTHpB\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Influencer\",\"col\":3}},{\"id\":\"kDALSj2U_k\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"YBlvnJScM2\",\"type\":\"card\",\"data\":{\"card_name\":\"Campaigns\",\"col\":4}}]",
+ "creation": "2026-02-06 02:45:14.501892",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "yellow",
+ "is_hidden": 0,
+ "label": "Influencer Dashboard",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Campaigns",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Social Media Campaign",
+   "link_count": 0,
+   "link_to": "Social Media Campaign",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-02-06 02:59:54.079841",
+ "modified_by": "Administrator",
+ "module": "Urmei",
+ "name": "Influencer Dashboard",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 29.0,
+ "shortcuts": [
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Influencer",
+   "link_to": "Influencer",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Influencer Dashboard"
+}

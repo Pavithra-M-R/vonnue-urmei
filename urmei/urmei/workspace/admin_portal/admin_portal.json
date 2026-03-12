@@ -1,0 +1,65 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"G7kpbVvUl-\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Admin Portal</span>\",\"col\":12}},{\"id\":\"TVTK934gjn\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Campaign Template\",\"col\":3}},{\"id\":\"VqLcms3gbY\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Brand\",\"col\":3}},{\"id\":\"Vpgfc36rKS\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"n7nddLwO7a\",\"type\":\"card\",\"data\":{\"card_name\":\"Social Media\",\"col\":4}}]",
+ "creation": "2026-02-02 11:26:52.118886",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Admin Portal",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Social Media",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Social Media Bucket",
+   "link_count": 0,
+   "link_to": "Social Media Bucket",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-02-02 17:57:37.957239",
+ "modified_by": "Administrator",
+ "module": "Urmei",
+ "name": "Admin Portal",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 30.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Brand",
+   "link_to": "Brand",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Pink",
+   "doc_view": "List",
+   "label": "Campaign Template",
+   "link_to": "Pricing Rule",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Admin Portal"
+}
