@@ -1,0 +1,63 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"g_TRpsPApM\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Brand Portal</span>\",\"col\":12}},{\"id\":\"0TTJUYqmKF\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Item\",\"col\":3}},{\"id\":\"pCDeRwOjZV\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Brand\",\"col\":3}},{\"id\":\"-EFTtumrgi\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Campaign Template\",\"col\":3}}]",
+ "creation": "2026-03-26 16:39:41.284055",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "yellow",
+ "is_hidden": 0,
+ "label": "Brand Portal",
+ "links": [],
+ "modified": "2026-05-18 16:25:37.905745",
+ "modified_by": "Administrator",
+ "module": "Urmei",
+ "name": "Brand Portal",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Brand Portal User"
+  },
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Brand Manager"
+  }
+ ],
+ "sequence_id": 31.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Brand",
+   "link_to": "Brand",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Item",
+   "link_to": "Item",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Campaign Template",
+   "link_to": "Pricing Rule",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Brand Portal"
+}

@@ -1,0 +1,156 @@
+{
+ "creation": "2026-05-07 13:05:39.715945",
+ "docstatus": 0,
+ "doctype": "Workflow",
+ "document_type": "Influencer",
+ "idx": 0,
+ "is_active": 1,
+ "modified": "2026-05-07 13:05:39.715945",
+ "modified_by": "Administrator",
+ "name": "Influencer",
+ "override_status": 0,
+ "owner": "Administrator",
+ "send_email_alert": 0,
+ "states": [
+  {
+   "allow_edit": "All",
+   "avoid_status_override": 0,
+   "doc_status": "0",
+   "is_optional_state": 0,
+   "send_email": 1,
+   "state": "Request Received"
+  },
+  {
+   "allow_edit": "All",
+   "avoid_status_override": 0,
+   "doc_status": "0",
+   "is_optional_state": 0,
+   "send_email": 1,
+   "state": "Under Verification"
+  },
+  {
+   "allow_edit": "All",
+   "avoid_status_override": 0,
+   "doc_status": "0",
+   "is_optional_state": 0,
+   "send_email": 1,
+   "state": "Verification Failed"
+  },
+  {
+   "allow_edit": "All",
+   "avoid_status_override": 0,
+   "doc_status": "0",
+   "is_optional_state": 0,
+   "send_email": 1,
+   "state": "Under Review"
+  },
+  {
+   "allow_edit": "All",
+   "avoid_status_override": 0,
+   "doc_status": "0",
+   "is_optional_state": 0,
+   "send_email": 1,
+   "state": "Approved"
+  },
+  {
+   "allow_edit": "All",
+   "avoid_status_override": 0,
+   "doc_status": "0",
+   "is_optional_state": 0,
+   "send_email": 1,
+   "state": "Account Setup In Progress"
+  },
+  {
+   "allow_edit": "All",
+   "avoid_status_override": 0,
+   "doc_status": "0",
+   "is_optional_state": 0,
+   "send_email": 1,
+   "state": "Activated"
+  },
+  {
+   "allow_edit": "All",
+   "avoid_status_override": 0,
+   "doc_status": "0",
+   "is_optional_state": 0,
+   "send_email": 1,
+   "state": "Verification Completed"
+  },
+  {
+   "allow_edit": "All",
+   "avoid_status_override": 0,
+   "doc_status": "0",
+   "is_optional_state": 0,
+   "send_email": 1,
+   "state": "Rejected"
+  }
+ ],
+ "transitions": [
+  {
+   "action": "Review",
+   "allow_self_approval": 1,
+   "allowed": "All",
+   "next_state": "Under Verification",
+   "send_email_to_creator": 0,
+   "state": "Request Received"
+  },
+  {
+   "action": "Approve",
+   "allow_self_approval": 1,
+   "allowed": "All",
+   "next_state": "Verification Completed",
+   "send_email_to_creator": 0,
+   "state": "Under Verification"
+  },
+  {
+   "action": "Reject",
+   "allow_self_approval": 1,
+   "allowed": "All",
+   "next_state": "Verification Failed",
+   "send_email_to_creator": 0,
+   "state": "Under Verification"
+  },
+  {
+   "action": "Review",
+   "allow_self_approval": 1,
+   "allowed": "All",
+   "next_state": "Under Review",
+   "send_email_to_creator": 0,
+   "state": "Verification Completed"
+  },
+  {
+   "action": "Approve",
+   "allow_self_approval": 1,
+   "allowed": "All",
+   "next_state": "Account Setup In Progress",
+   "send_email_to_creator": 0,
+   "state": "Under Review"
+  },
+  {
+   "action": "Reject",
+   "allow_self_approval": 1,
+   "allowed": "All",
+   "next_state": "Rejected",
+   "send_email_to_creator": 0,
+   "state": "Under Review"
+  },
+  {
+   "action": "Approve",
+   "allow_self_approval": 1,
+   "allowed": "All",
+   "next_state": "Activated",
+   "send_email_to_creator": 0,
+   "state": "Account Setup In Progress"
+  },
+  {
+   "action": "Reject",
+   "allow_self_approval": 1,
+   "allowed": "All",
+   "next_state": "Rejected",
+   "send_email_to_creator": 0,
+   "state": "Account Setup In Progress"
+  }
+ ],
+ "workflow_name": "Influencer",
+ "workflow_state_field": "workflow_state"
+}

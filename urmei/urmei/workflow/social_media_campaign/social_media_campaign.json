@@ -1,0 +1,76 @@
+{
+ "creation": "2026-05-07 12:40:51.104199",
+ "docstatus": 0,
+ "doctype": "Workflow",
+ "document_type": "Social Media Campaign",
+ "idx": 0,
+ "is_active": 1,
+ "modified": "2026-05-08 15:34:36.821814",
+ "modified_by": "Administrator",
+ "name": "Social Media Campaign",
+ "override_status": 0,
+ "owner": "Administrator",
+ "send_email_alert": 0,
+ "states": [
+  {
+   "allow_edit": "All",
+   "avoid_status_override": 0,
+   "doc_status": "0",
+   "is_optional_state": 0,
+   "send_email": 1,
+   "state": "Pending"
+  },
+  {
+   "allow_edit": "All",
+   "avoid_status_override": 0,
+   "doc_status": "0",
+   "is_optional_state": 0,
+   "send_email": 1,
+   "state": "Approved"
+  },
+  {
+   "allow_edit": "All",
+   "avoid_status_override": 0,
+   "doc_status": "0",
+   "is_optional_state": 0,
+   "send_email": 1,
+   "state": "Rejected"
+  },
+  {
+   "allow_edit": "All",
+   "avoid_status_override": 0,
+   "doc_status": "0",
+   "is_optional_state": 0,
+   "send_email": 1,
+   "state": "Inactive"
+  }
+ ],
+ "transitions": [
+  {
+   "action": "Approve",
+   "allow_self_approval": 1,
+   "allowed": "All",
+   "next_state": "Approved",
+   "send_email_to_creator": 0,
+   "state": "Pending"
+  },
+  {
+   "action": "Reject",
+   "allow_self_approval": 1,
+   "allowed": "All",
+   "next_state": "Rejected",
+   "send_email_to_creator": 0,
+   "state": "Pending"
+  },
+  {
+   "action": "Stop",
+   "allow_self_approval": 1,
+   "allowed": "All",
+   "next_state": "Inactive",
+   "send_email_to_creator": 0,
+   "state": "Approved"
+  }
+ ],
+ "workflow_name": "Social Media Campaign",
+ "workflow_state_field": "workflow_state"
+}

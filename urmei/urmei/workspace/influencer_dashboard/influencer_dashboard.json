@@ -1,7 +1,7 @@
 {
  "charts": [],
- "content": "[{\"id\":\"90eKwGTHpB\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Influencer\",\"col\":3}},{\"id\":\"kDALSj2U_k\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"YBlvnJScM2\",\"type\":\"card\",\"data\":{\"card_name\":\"Campaigns\",\"col\":4}}]",
- "creation": "2026-02-06 02:45:14.501892",
+ "content": "[{\"id\":\"ORMZhjyedD\",\"type\":\"paragraph\",\"data\":{\"text\":\"<span class=\\\"h3\\\"><b>My Profile</b></span>\",\"col\":12}},{\"id\":\"90eKwGTHpB\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Profile\",\"col\":5}},{\"id\":\"kT0Rlt681B\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Social Media Campaign\",\"col\":5}},{\"id\":\"KOrBt2WXen\",\"type\":\"paragraph\",\"data\":{\"text\":\"<span class=\\\"h3\\\"><b>Commission Details</b></span><br>\",\"col\":12}},{\"id\":\"rRKcsjEDRi\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Expected Commission\",\"col\":4}},{\"id\":\"f0GkYNhUJH\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Earned Commission\",\"col\":4}}]",
+ "creation": "2026-03-25 15:38:19.125009",
  "custom_blocks": [],
  "docstatus": 0,
  "doctype": "Workspace",
@@ -11,44 +11,45 @@
  "indicator_color": "yellow",
  "is_hidden": 0,
  "label": "Influencer Dashboard",
- "links": [
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Campaigns",
-   "link_count": 1,
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Card Break"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Social Media Campaign",
-   "link_count": 0,
-   "link_to": "Social Media Campaign",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  }
- ],
- "modified": "2026-02-06 02:59:54.079841",
+ "links": [],
+ "modified": "2026-03-26 17:41:05.838041",
  "modified_by": "Administrator",
  "module": "Urmei",
  "name": "Influencer Dashboard",
- "number_cards": [],
+ "number_cards": [
+  {
+   "label": "Total Expected Commission",
+   "number_card_name": "Total Expected Commission"
+  },
+  {
+   "label": "Total Earned Commission",
+   "number_card_name": "Total Earned Commission"
+  }
+ ],
  "owner": "Administrator",
  "parent_page": "",
  "public": 1,
  "quick_lists": [],
- "roles": [],
+ "roles": [
+  {
+   "role": "Influencer"
+  }
+ ],
  "sequence_id": 29.0,
  "shortcuts": [
   {
    "color": "Green",
    "doc_view": "List",
-   "label": "Influencer",
+   "label": "Profile",
    "link_to": "Influencer",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Social Media Campaign",
+   "link_to": "Social Media Campaign",
    "stats_filter": "[]",
    "type": "DocType"
   }

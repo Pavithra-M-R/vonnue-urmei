@@ -1,18 +1,23 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "field:campaign_name",
+ "autoname": "hash",
  "creation": "2026-01-27 15:40:38.974737",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
+  "workflow_state",
   "campaign_name",
   "valid_from",
   "valid_till",
+  "hashtag",
+  "custom_campaign_status",
   "column_break_tkay",
-  "influncer",
+  "influencer",
   "campaign_code",
   "pricing_rule",
+  "custom_description",
+  "custom_referral_link",
   "commission_details_section",
   "expected_commission",
   "column_break_oacp",
@@ -26,14 +31,15 @@
   "image_3",
   "column_break_orok",
   "facebook_campaign_link",
-  "ticktok_campaign_link"
+  "ticktok_campaign_link",
+  "amended_from"
  ],
  "fields": [
   {
    "fieldname": "campaign_name",
    "fieldtype": "Data",
    "label": "Campaign Name",
-   "unique": 1
+   "no_copy": 1
   },
   {
    "fieldname": "valid_from",
@@ -50,12 +56,6 @@
    "fieldtype": "Column Break"
   },
   {
-   "fieldname": "influncer",
-   "fieldtype": "Link",
-   "label": "Influncer",
-   "options": "Influencer"
-  },
-  {
    "fieldname": "campaign_code",
    "fieldtype": "Data",
    "label": "Campaign Code"
@@ -63,7 +63,7 @@
   {
    "fieldname": "pricing_rule",
    "fieldtype": "Link",
-   "label": "Pricing Rule",
+   "label": "Campaign Template",
    "options": "Pricing Rule"
   },
   {
@@ -80,11 +80,6 @@
    "fieldname": "image_2",
    "fieldtype": "Attach Image",
    "label": "Image 2"
-  },
-  {
-   "fieldname": "image_3",
-   "fieldtype": "Attach Image",
-   "label": "Image 3"
   },
   {
    "fieldname": "column_break_orok",
@@ -131,7 +126,60 @@
    "fieldname": "quotation_details_of_smc",
    "fieldtype": "Table",
    "label": "Quotation Details Of SMC",
-   "options": "Quotations Of SMC"
+   "options": "SMC Quotation Table"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Social Media Campaign",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "influencer",
+   "fieldtype": "Link",
+   "label": "Influencer",
+   "options": "Influencer"
+  },
+  {
+   "fieldname": "image_3",
+   "fieldtype": "Attach Image",
+   "label": "Image 3"
+  },
+  {
+   "fieldname": "workflow_state",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Workflow State",
+   "no_copy": 1,
+   "options": "Workflow State"
+  },
+  {
+   "fieldname": "hashtag",
+   "fieldtype": "Data",
+   "label": "Hashtag",
+   "translatable": 1
+  },
+  {
+   "fieldname": "custom_description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "custom_referral_link",
+   "fieldtype": "Small Text",
+   "label": "Referral Link",
+   "read_only": 1,
+   "translatable": 1
+  },
+  {
+   "fieldname": "custom_campaign_status",
+   "fieldtype": "Select",
+   "label": "Campaign Status",
+   "options": "Draft\nArtifacts pending\nArtifacts uploaded"
   }
  ],
  "grid_page_length": 50,
@@ -142,11 +190,11 @@
    "link_fieldname": "custom_social_media_campaign"
   }
  ],
- "modified": "2026-02-13 15:56:05.737792",
+ "modified": "2026-05-28 17:51:22.551582",
  "modified_by": "Administrator",
  "module": "Urmei",
  "name": "Social Media Campaign",
- "naming_rule": "By fieldname",
+ "naming_rule": "Random",
  "owner": "anu@mail.com",
  "permissions": [
   {
@@ -166,5 +214,6 @@
  "rows_threshold_for_grid_search": 20,
  "sort_field": "modified",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "title_field": "campaign_name"
 }

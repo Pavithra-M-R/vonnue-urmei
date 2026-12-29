@@ -3,16 +3,21 @@ import json
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.utils import add_days, getdate, nowdate
+from frappe.utils import add_days, get_url, getdate, nowdate
 
 
 class SocialMediaCampaign(Document):
-	pass
+	def before_save(self):
+		self.custom_referral_link = f"/api/resource/Social Media Campaign/{self.name}"
 
 
 @frappe.whitelist()
 def create_quotation_from_campaigns(camp_name: str, qty: float) -> dict:
 	campaign = frappe.get_doc("Social Media Campaign", camp_name)
+
+	if campaign.workflow_state == "Inactive":
+		frappe.throw(_("Cannot create Quotation for an Inactive Campaign"))
+
 	user = frappe.session.user
 
 	customer_link = frappe.db.get_value(
@@ -58,7 +63,16 @@ def create_quotation_from_campaigns(camp_name: str, qty: float) -> dict:
 		return {"created": False, "message": "No Pricing Rule linked to Campaign"}
 
 	pricing_rule = frappe.get_doc("Pricing Rule", campaign.pricing_rule)
-
+	quotation.company = pricing_rule.company
+	quotation.currency = pricing_rule.currency
+	# If quotation is existing, ensure selling_price_list is set
+	# if not quotation.selling_price_list:
+	# if pricing_rule.for_price_list:
+	# quotation.selling_price_list = pricing_rule.for_price_list
+	# else:
+	# quotation.selling_price_list = (
+	# frappe.get_value("Company", pricing_rule.company, "default_price_list") or "Standard Selling"
+	# )
 	for pr_item in pricing_rule.items:
 		existing_row = None
 		for row in quotation.items:

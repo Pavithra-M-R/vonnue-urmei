@@ -1,7 +1,7 @@
 {
  "charts": [],
- "content": "[{\"id\":\"G7kpbVvUl-\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Admin Portal</span>\",\"col\":12}},{\"id\":\"TVTK934gjn\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Campaign Template\",\"col\":3}},{\"id\":\"VqLcms3gbY\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Brand\",\"col\":3}},{\"id\":\"Vpgfc36rKS\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"n7nddLwO7a\",\"type\":\"card\",\"data\":{\"card_name\":\"Social Media\",\"col\":4}}]",
- "creation": "2026-02-02 11:26:52.118886",
+ "content": "[{\"id\":\"VVR8gQI1zv\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"CTJyGC90pA\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total No Of Influencer\",\"col\":4}},{\"id\":\"ddwFZbVjxX\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Customer\",\"col\":4}},{\"id\":\"DHXm8Adgwl\",\"type\":\"paragraph\",\"data\":{\"text\":\"<span class=\\\"h3\\\"><b>User Groups</b></span>\",\"col\":12}},{\"id\":\"FGbXybxrQB\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Influencer\",\"col\":3}},{\"id\":\"xBJue1gjVU\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Customer\",\"col\":3}},{\"id\":\"VqLcms3gbY\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Brand\",\"col\":3}},{\"id\":\"Y_yzTkl0DY\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"G7kpbVvUl-\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Campaign and Templates</span>\",\"col\":12}},{\"id\":\"TVTK934gjn\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Campaign Template\",\"col\":3}},{\"id\":\"Dy2VZZF9Gj\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Social Media Campaign\",\"col\":3}},{\"id\":\"Vpgfc36rKS\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Jo4syamq3x\",\"type\":\"paragraph\",\"data\":{\"text\":\"<span class=\\\"h3\\\"><b>Masters</b></span>\",\"col\":12}},{\"id\":\"AorsttxUwf\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Item\",\"col\":4}},{\"id\":\"PwIuvGQfx2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Item Price\",\"col\":4}},{\"id\":\"TkSJj3vSq7\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Social Media Channel\",\"col\":4}},{\"id\":\"B8p47hrjGQ\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Orders\",\"col\":4}},{\"id\":\"Gl3tfwPRZh\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Total Quotation\",\"col\":4}},{\"id\":\"TYsNYOHLkR\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Invoices\",\"col\":4}}]",
+ "creation": "2026-03-25 15:38:19.160282",
  "custom_blocks": [],
  "docstatus": 0,
  "doctype": "Workspace",
@@ -11,37 +11,30 @@
  "indicator_color": "green",
  "is_hidden": 0,
  "label": "Admin Portal",
- "links": [
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Social Media",
-   "link_count": 1,
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Card Break"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Social Media Bucket",
-   "link_count": 0,
-   "link_to": "Social Media Bucket",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  }
- ],
- "modified": "2026-02-02 17:57:37.957239",
+ "links": [],
+ "modified": "2026-05-18 16:49:28.199203",
  "modified_by": "Administrator",
  "module": "Urmei",
  "name": "Admin Portal",
- "number_cards": [],
+ "number_cards": [
+  {
+   "label": "Total No Of Influencer",
+   "number_card_name": "Total Influencer"
+  },
+  {
+   "label": "Total Customer",
+   "number_card_name": "Total Customer"
+  }
+ ],
  "owner": "Administrator",
  "parent_page": "",
  "public": 1,
  "quick_lists": [],
- "roles": [],
+ "roles": [
+  {
+   "role": "Administrator"
+  }
+ ],
  "sequence_id": 30.0,
  "shortcuts": [
   {
@@ -53,10 +46,82 @@
    "type": "DocType"
   },
   {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Influencer",
+   "link_to": "Influencer",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Orders",
+   "link_to": "Sales Order",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Social Media Campaign",
+   "link_to": "Social Media Campaign",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Item",
+   "link_to": "Item",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
    "color": "Pink",
    "doc_view": "List",
    "label": "Campaign Template",
    "link_to": "Pricing Rule",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Customer",
+   "link_to": "Customer",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Total Quotation",
+   "link_to": "Quotation",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Social Media Channel",
+   "link_to": "Social Media Channel",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Item Price",
+   "link_to": "Item Price",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Invoices",
+   "link_to": "Sales Invoice",
    "stats_filter": "[]",
    "type": "DocType"
   }

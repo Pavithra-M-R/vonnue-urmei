@@ -6,6 +6,7 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
+  "workflow_state",
   "naming_series",
   "image",
   "full_name",
@@ -15,6 +16,8 @@
   "amended_from",
   "email",
   "phone",
+  "deletion_reason",
+  "additional_details",
   "address_details_section",
   "address_title",
   "address_type",
@@ -27,7 +30,7 @@
   "postal_code",
   "fax",
   "region",
-  "social_media_bucket_section"
+  "social_media_channel_section"
  ],
  "fields": [
   {
@@ -144,9 +147,32 @@
    "label": "Image"
   },
   {
-   "fieldname": "social_media_bucket_section",
+   "fieldname": "workflow_state",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Workflow State",
+   "no_copy": 1,
+   "options": "Workflow State"
+  },
+  {
+   "fieldname": "deletion_reason",
+   "fieldtype": "Select",
+   "label": "Reason for Account Deletion",
+   "options": "No relevant campaigns\nTechnical issues in the platform\nToo many notifications or messages\nDidn't find what I was looking for\nLow or inconsistent payouts\nPoor communication\nOthers",
+   "translatable": 1
+  },
+  {
+   "depends_on": "eval:doc.deletion_reason == \"Others\"",
+   "fieldname": "additional_details",
+   "fieldtype": "Small Text",
+   "label": "Additional details on Account Deletion(Other)",
+   "mandatory_depends_on": "eval:doc.deletion_reason == \"Others\"",
+   "translatable": 1
+  },
+  {
+   "fieldname": "social_media_channel_section",
    "fieldtype": "Section Break",
-   "label": "Social Media Bucket Section"
+   "label": "Social Media Channel Section"
   }
  ],
  "grid_page_length": 50,
@@ -155,10 +181,10 @@
  "links": [
   {
    "link_doctype": "Social Media Campaign",
-   "link_fieldname": "influncer"
+   "link_fieldname": "influencer"
   }
  ],
- "modified": "2026-02-11 12:15:29.294597",
+ "modified": "2026-06-06 10:04:23.387020",
  "modified_by": "Administrator",
  "module": "Urmei",
  "name": "Influencer",

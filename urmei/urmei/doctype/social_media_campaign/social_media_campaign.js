@@ -1,21 +1,23 @@
 frappe.ui.form.on("Social Media Campaign", {
-	refresh(frm) {
-		frm.add_custom_button(__("Create Quotation from Campaigns"), () => {
-			frappe.call({
-				method: "urmei.urmei.doctype.social_media_campaign.social_media_campaign.create_quotation_from_campaigns",
-				args: {
-					camp_name: frm.doc.name,
-					qty: 1,
-				},
-				freeze: true,
-				freeze_message: __("Creating Quotation..."),
-				callback(r) {
-					if (r.message && r.message.name) {
-						frappe.set_route("Form", "Quotation", r.message.name);
-					}
-				},
+	onload(frm) {
+		if (frm.doc.workflow_state !== "Inactive") {
+			frm.add_custom_button(__("Create Quotation from Campaigns"), () => {
+				frappe.call({
+					method: "urmei.urmei.doctype.social_media_campaign.social_media_campaign.create_quotation_from_campaigns",
+					args: {
+						camp_name: frm.doc.name,
+						qty: 1,
+					},
+					freeze: true,
+					freeze_message: __("Creating Quotation..."),
+					callback(r) {
+						if (r.message && r.message.name) {
+							frappe.set_route("Form", "Quotation", r.message.name);
+						}
+					},
+				});
 			});
-		});
+		}
 		frappe.call({
 			method: "urmei.urmei.doctype.social_media_campaign.social_media_campaign.get_expected_commission",
 			args: { campaign: frm.doc.name },

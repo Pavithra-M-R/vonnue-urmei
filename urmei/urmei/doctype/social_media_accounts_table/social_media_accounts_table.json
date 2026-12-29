@@ -1,0 +1,63 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-05-08 16:06:21.656754",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "social_media_accounts",
+  "image_1",
+  "image_2",
+  "image_3",
+  "asset_4"
+ ],
+ "fields": [
+  {
+   "fieldname": "social_media_accounts",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Social Media Accounts",
+   "options": "Social Media Accounts"
+  },
+  {
+   "fieldname": "image_1",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Asset 1"
+  },
+  {
+   "fieldname": "image_2",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Asset 2"
+  },
+  {
+   "fieldname": "image_3",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Asset 3"
+  },
+  {
+   "fieldname": "asset_4",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Asset 4"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-05-08 16:09:01.977199",
+ "modified_by": "Administrator",
+ "module": "Urmei",
+ "name": "Social Media Accounts Table",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

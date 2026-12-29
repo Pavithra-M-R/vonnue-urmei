@@ -248,13 +248,45 @@ app_license = "mit"
 doctype_js = {
 	"Social Media Campaign": "urmei/doctype/social_media_campaign/social_media_campaign.js",
 	"Quotation": "public/js/quotation.js",
+    "Item": "public/js/item.js",
 }
 
-fixtures = [
-	{"doctype": "Workspace", "filters": {"name": ["in", ["Influencer Dashboard", "Admin Portal"]]}},
-	{"doctype": "Report", "filters": [["name", "=", "Sales Order Based On Role"]]},
-	{"doctype": "Custom Field", "filters": [["module", "=", "Urmei"]]},
-	{"doctype": "Property Setter", "filters": [["module", "=", "Urmei"]]},
-]
+scheduler_events = {"cron": {"0 0 * * *": ["urmei.api.invoice_commission_calc_using_scheduler"]}}
+fixtures = ["Custom Field", "Property Setter"]
+doc_events = {
+	"Pricing Rule": {
+		"after_insert": "urmei.utils.pricing_rule.move_files_to_social_media_folder",
+		"on_update": "urmei.utils.pricing_rule.move_files_to_social_media_folder",
+	},
+	"Quotation": {
+		"validate": "urmei.urmei.doc_events.social_media_campaign.validate_social_media_campaign",
+	},
+	"Brand": {
+		"before_save": "urmei.api.brand_manager.provision_brand_manager_users",
+	},
+	"Social Media Campaign": {
+		"on_update": "urmei.urmei.doc_events.social_media_campaign.notify_workflow_change",
+	},
+	"Ratings and Review": {
+		"validate": "urmei.urmei.doctype.ratings_and_review.ratings_and_review.validate",
+		"after_insert": [
+			"urmei.urmei.doctype.ratings_and_review.ratings_and_review.update_item_rating",
+			"urmei.urmei.doctype.ratings_and_review.ratings_and_review.update_item_review_summary",
+		],
+		"on_update": [
+			"urmei.urmei.doctype.ratings_and_review.ratings_and_review.update_item_rating",
+			"urmei.urmei.doctype.ratings_and_review.ratings_and_review.update_item_review_summary",
+		],
+		"on_trash": [
+			"urmei.urmei.doctype.ratings_and_review.ratings_and_review.update_item_rating",
+			"urmei.urmei.doctype.ratings_and_review.ratings_and_review.update_item_review_summary",
+		],
+	},
+}
+after_install = "urmei.install.after_install"
 
-scheduler_events = {"daily": ["urmei.api.invoice_commission_calc_using_scheduler"]}
+# app_include_js = [
+#     "/assets/urmei/js/item.js"
+# ]
+
+# app_include_js = "/assets/urmei/js/item.js"
